@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-16T16:55:04+00:00",
+  "title": "Design System: CEAC Holdings",
+  "extensions": {
+    "colorMeta": {
+      "receipt-paper": {
+        "role": "neutral",
+        "displayName": "Receipt Paper",
+        "canonical": "oklch(97.5% 0.003 128.5)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252524",
+          "#424241",
+          "#616160",
+          "#828381",
+          "#a4a5a4",
+          "#c9c9c8",
+          "#eeefed"
+        ]
+      },
+      "surface-white": {
+        "role": "neutral",
+        "displayName": "Surface White",
+        "canonical": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "oklch(24.5% 0.028 257.5)",
+        "tonalRamp": [
+          "#070b12",
+          "#1f252f",
+          "#3a434e",
+          "#586271",
+          "#798392",
+          "#9ca6b4",
+          "#c1cad6",
+          "#e8eff9"
+        ]
+      },
+      "muted-slate": {
+        "role": "neutral",
+        "displayName": "Muted Slate",
+        "canonical": "oklch(50.7% 0.022 255.6)",
+        "tonalRamp": [
+          "#080b10",
+          "#20252d",
+          "#3c434c",
+          "#5a626d",
+          "#7a838f",
+          "#9ea6b0",
+          "#c3cad3",
+          "#e9eff7"
+        ]
+      },
+      "rule-gray": {
+        "role": "neutral",
+        "displayName": "Rule Gray",
+        "canonical": "oklch(89.3% 0.008 253.9)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#232528",
+          "#404245",
+          "#5e6166",
+          "#7f8387",
+          "#a2a5a9",
+          "#c7c9cd",
+          "#eceff1"
+        ]
+      },
+      "dispatch-blue": {
+        "role": "primary",
+        "displayName": "Dispatch Blue",
+        "canonical": "oklch(42.1% 0.086 249.2)",
+        "tonalRamp": [
+          "#000b1e",
+          "#0a2640",
+          "#224465",
+          "#3b648d",
+          "#5c86b1",
+          "#83a9d0",
+          "#accdef",
+          "#d6f2ff"
+        ]
+      },
+      "signal-amber": {
+        "role": "secondary",
+        "displayName": "Signal Amber",
+        "canonical": "oklch(79.6% 0.164 82.2)",
+        "tonalRamp": [
+          "#1d0300",
+          "#3f1a00",
+          "#643600",
+          "#8b5400",
+          "#af7600",
+          "#ce9c2f",
+          "#eec26f",
+          "#ffe9a7"
+        ]
+      },
+      "bubble-gray": {
+        "role": "neutral",
+        "displayName": "Bubble Gray",
+        "canonical": "oklch(94.7% 0.009 247.9)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#232528",
+          "#3f4246",
+          "#5e6266",
+          "#7f8387",
+          "#a2a5a9",
+          "#c6c9cd",
+          "#eceff2"
+        ]
+      }
+    },
+    "darkMode": {
+      "trigger": "prefers-color-scheme: dark",
+      "overrides": {
+        "receipt-paper": "#121820",
+        "surface-white": "#1a222c",
+        "ink": "#e8ebee",
+        "muted-slate": "#a2abb5",
+        "rule-gray": "#2f3944",
+        "dispatch-blue": "#8cb8e0",
+        "on-dispatch-blue": "#121820",
+        "bubble-gray": "#26313d"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Page titles (h1) only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings (h2)."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Step and sub-section headings (h3)."
+      },
+      "numeral": {
+        "displayName": "Step Numeral",
+        "purpose": "How it works step numbers, in Dispatch Blue."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Home hero paragraph."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All running text, capped at 68ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Nav, effective dates, panel titles, message bubbles."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Figure captions and footer."
+      }
+    },
+    "shadows": [],
+    "focus": {
+      "value": "3px solid #f0b000",
+      "offset": "2px",
+      "radius": "2px",
+      "purpose": "Global :focus-visible ring on every focusable element."
+    },
+    "motion": [],
+    "breakpoints": [
+      {
+        "name": "mobile",
+        "value": "760px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The single solid action style: hero Call button and the 404 way home.",
+      "html": "<a class=\"ds-button\" href=\"#\">Call (202) 644-7965</a>",
+      "css": ":host{--paper:#f6f7f5;--surface:#fff;--ink:#18212e;--muted:#5d6672;--rule:#d8dce1;--brand:#23507a;--brand-ink:#fff;--signal:#f0b000;--bubble:#e9eef3;--font-heading:'Schibsted Grotesk','Helvetica Neue',Arial,sans-serif;--font-body:'Source Serif 4',Georgia,'Times New Roman',serif} .ds-button{display:inline-block;padding:14px 24px;border-radius:8px;background:var(--brand);color:var(--brand-ink);font-family:var(--font-heading);font-size:1rem;font-weight:600;text-decoration:none}.ds-button:hover{filter:brightness(1.12)}.ds-button:active{filter:brightness(0.95)}.ds-button:focus-visible{outline:3px solid var(--signal);outline-offset:2px;border-radius:2px;}"
+    },
+    {
+      "name": "Site Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Header wordmark and muted nav links; current page underlined in Dispatch Blue.",
+      "html": "<header class=\"ds-header\"><a class=\"ds-wordmark\" href=\"#\">CEAC Holdings</a><nav class=\"ds-nav\"><a href=\"#\" aria-current=\"page\">Home</a><a href=\"#\">Call notifications</a><a href=\"#\">SMS Terms</a><a href=\"#\">Privacy</a></nav></header>",
+      "css": ":host{--paper:#f6f7f5;--surface:#fff;--ink:#18212e;--muted:#5d6672;--rule:#d8dce1;--brand:#23507a;--brand-ink:#fff;--signal:#f0b000;--bubble:#e9eef3;--font-heading:'Schibsted Grotesk','Helvetica Neue',Arial,sans-serif;--font-body:'Source Serif 4',Georgia,'Times New Roman',serif} .ds-header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px;padding:28px 16px;font-family:var(--font-heading);background:var(--paper)}.ds-wordmark{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;color:var(--ink);text-decoration:none}.ds-nav{display:flex;flex-wrap:wrap;gap:4px 24px;font-size:0.9375rem}.ds-nav a{color:var(--muted);text-decoration:none;padding:4px 0;border-bottom:2px solid transparent}.ds-nav a:hover{color:var(--ink)}.ds-nav a[aria-current=page]{color:var(--ink);border-bottom-color:var(--brand)}.ds-nav a:focus-visible,.ds-wordmark:focus-visible{outline:3px solid var(--signal);outline-offset:2px;border-radius:2px;}"
+    },
+    {
+      "name": "Inline Link",
+      "kind": "custom",
+      "refersTo": "dispatch-blue",
+      "description": "Body-text link with a thin offset underline that thickens on hover.",
+      "html": "<p class=\"ds-text\">See our <a class=\"ds-link\" href=\"#\">SMS Terms</a> for details.</p>",
+      "css": ":host{--paper:#f6f7f5;--surface:#fff;--ink:#18212e;--muted:#5d6672;--rule:#d8dce1;--brand:#23507a;--brand-ink:#fff;--signal:#f0b000;--bubble:#e9eef3;--font-heading:'Schibsted Grotesk','Helvetica Neue',Arial,sans-serif;--font-body:'Source Serif 4',Georgia,'Times New Roman',serif} .ds-text{font-family:var(--font-body);font-size:1.125rem;line-height:1.65;color:var(--ink)}.ds-link{color:var(--brand);text-underline-offset:0.18em;text-decoration-thickness:1px}.ds-link:hover{text-decoration-thickness:2px}.ds-link:focus-visible{outline:3px solid var(--signal);outline-offset:2px;border-radius:2px;}"
+    },
+    {
+      "name": "Notification Card",
+      "kind": "card",
+      "refersTo": "notification-card",
+      "description": "Signature home-page example of the call-summary text an owner receives.",
+      "html": "<figure class=\"ds-card\"><p class=\"ds-sender\">CEAC Holdings</p><p class=\"ds-bubble\">CEAC Holdings: After-hours call 8:15pm (2m14s)<br>Dave Turner, (555) 000-0142<br>New booking - burst pipe, wants someone tonight<br>Transfer to you: no answer</p><figcaption class=\"ds-caption\">Example call summary.</figcaption></figure>",
+      "css": ":host{--paper:#f6f7f5;--surface:#fff;--ink:#18212e;--muted:#5d6672;--rule:#d8dce1;--brand:#23507a;--brand-ink:#fff;--signal:#f0b000;--bubble:#e9eef3;--font-heading:'Schibsted Grotesk','Helvetica Neue',Arial,sans-serif;--font-body:'Source Serif 4',Georgia,'Times New Roman',serif} .ds-card{margin:0;padding:24px;background:var(--surface);border:1px solid var(--rule);border-radius:20px;font-family:var(--font-heading);color:var(--ink);max-width:420px}.ds-sender{display:flex;align-items:center;gap:10px;margin:0 0 16px;font-size:0.875rem;font-weight:600}.ds-sender::before{content:'';width:10px;height:10px;border-radius:50%;background:var(--signal)}.ds-bubble{margin:0;padding:16px 18px;background:var(--bubble);border-radius:18px 18px 18px 4px;font-size:0.9375rem;line-height:1.5}.ds-caption{margin-top:14px;font-size:0.8125rem;color:var(--muted)}"
+    },
+    {
+      "name": "Message Bubble",
+      "kind": "custom",
+      "refersTo": "message-bubble",
+      "description": "SMS wording shown exactly as sent, with a chat-tail corner.",
+      "html": "<p class=\"ds-message\">CEAC Holdings: You're subscribed to call notifications. Msg frequency varies. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out.</p>",
+      "css": ":host{--paper:#f6f7f5;--surface:#fff;--ink:#18212e;--muted:#5d6672;--rule:#d8dce1;--brand:#23507a;--brand-ink:#fff;--signal:#f0b000;--bubble:#e9eef3;--font-heading:'Schibsted Grotesk','Helvetica Neue',Arial,sans-serif;--font-body:'Source Serif 4',Georgia,'Times New Roman',serif} .ds-message{max-width:30em;margin:0;padding:14px 18px;background:var(--bubble);color:var(--ink);border-radius:18px 18px 18px 4px;font-family:var(--font-heading);font-size:0.9375rem;line-height:1.5}"
+    },
+    {
+      "name": "Consent Preview",
+      "kind": "card",
+      "refersTo": "consent-preview",
+      "description": "Bordered panel reproducing the SMS consent statement beside an unticked checkbox.",
+      "html": "<div class=\"ds-consent\"><p class=\"ds-consent-title\">The consent statement on the form reads:</p><p class=\"ds-consent-statement\">I agree to receive call notification texts from CEAC Holdings at the number provided. Message frequency varies. Message and data rates may apply. Reply STOP to opt out, HELP for help.</p></div>",
+      "css": ":host{--paper:#f6f7f5;--surface:#fff;--ink:#18212e;--muted:#5d6672;--rule:#d8dce1;--brand:#23507a;--brand-ink:#fff;--signal:#f0b000;--bubble:#e9eef3;--font-heading:'Schibsted Grotesk','Helvetica Neue',Arial,sans-serif;--font-body:'Source Serif 4',Georgia,'Times New Roman',serif} .ds-consent{margin:32px 0;padding:24px;background:var(--surface);border:1px solid var(--rule);border-radius:12px;color:var(--ink);font-family:var(--font-body);font-size:1.125rem;line-height:1.65}.ds-consent-title{margin:0 0 16px;font-family:var(--font-heading);font-size:0.9375rem;font-weight:600;color:var(--muted)}.ds-consent-statement{position:relative;margin:0;padding-left:34px}.ds-consent-statement::before{content:'';position:absolute;top:0.3em;left:0;width:20px;height:20px;border:2px solid var(--muted);border-radius:4px;background:var(--paper)}"
+    },
+    {
+      "name": "Document Heading with Effective Date",
+      "kind": "custom",
+      "refersTo": "display",
+      "description": "Legal-page title followed by its muted effective-date line.",
+      "html": "<div class=\"ds-doc\"><h1 class=\"ds-h1\">Pricing</h1><p class=\"ds-effective\">Effective December 12, 2026</p><p class=\"ds-body\">CEAC Holdings provides an AI receptionist for small service businesses, sold as a monthly subscription.</p></div>",
+      "css": ":host{--paper:#f6f7f5;--surface:#fff;--ink:#18212e;--muted:#5d6672;--rule:#d8dce1;--brand:#23507a;--brand-ink:#fff;--signal:#f0b000;--bubble:#e9eef3;--font-heading:'Schibsted Grotesk','Helvetica Neue',Arial,sans-serif;--font-body:'Source Serif 4',Georgia,'Times New Roman',serif} .ds-doc{max-width:68ch;background:var(--paper);color:var(--ink);padding:16px}.ds-h1{font-family:var(--font-heading);font-size:clamp(2.25rem,5vw,3.5rem);font-weight:700;line-height:1.15;letter-spacing:-0.025em;margin:0 0 8px;text-wrap:balance}.ds-effective{margin:0 0 40px;font-family:var(--font-heading);font-size:0.9375rem;color:var(--muted)}.ds-body{font-family:var(--font-body);font-size:1.125rem;line-height:1.65;margin:0}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Plain-Spoken Notice",
+    "overview": "The site reads like a well-set public notice: everything a business owner or a compliance reviewer needs is stated plainly, in order, at a comfortable reading size, with nothing tucked away. Trust comes from legibility and restraint, not from visual persuasion. A serif body text set for long reading carries the facts. A compact grotesk handles everything that labels, navigates or acts.\n\nThe one moment of product theater is the text-message bubble: the call summary the owner actually receives, shown in the same form it arrives. It is the only rounded, \"phone-like\" shape on the site, and it always carries real wording from the service.\n\nColor is almost absent. Off-white paper, near-black ink and a single deep blue do nearly all the work. Amber appears only where something needs attention right now: keyboard focus and the \"new message\" dot.",
+    "keyCharacteristics": [
+      "Flat: no shadows anywhere; panels are separated by thin gray borders and white-on-paper contrast.",
+      "Two type voices: serif for reading, grotesk for chrome, labels and actions.",
+      "One action color (Dispatch Blue); one attention color (Signal Amber), used sparingly.",
+      "Comfortable reading measure (68ch) on document pages.",
+      "Automatic dark mode that follows the operating system."
+    ],
+    "rules": [
+      {
+        "name": "The One Action Color Rule",
+        "body": "Dispatch Blue is reserved for things you can click or tap, plus the step numerals. Don't use it for decoration, backgrounds or section fills.",
+        "section": "colors"
+      },
+      {
+        "name": "The Amber Means Now Rule",
+        "body": "Signal Amber marks attention in the present moment (focus, a new message). If it appears anywhere else, it's wrong.",
+        "section": "colors"
+      },
+      {
+        "name": "The No Shadows Rule",
+        "body": "Never add a drop shadow. If a panel needs to stand apart, give it Surface White and a 1px border.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do set running text in Source Serif 4 at 1.125rem with 1.65 line height, capped at 68ch.",
+      "Do use Schibsted Grotesk for every heading, label, nav item, button and message bubble.",
+      "Do separate panels with Surface White and a 1px Rule Gray (#d8dce1) border.",
+      "Do show SMS content in the Message Bubble with the exact wording the service sends.",
+      "Do keep the 3px Signal Amber focus outline on every focusable element.",
+      "Do define every new color in both the light and the dark `:root` blocks."
+    ],
+    "donts": [
+      "Don't add drop shadows, gradients or background images.",
+      "Don't use Dispatch Blue (#23507a) for anything that isn't interactive or a step numeral.",
+      "Don't use Signal Amber (#f0b000) outside focus and the new-message dot.",
+      "Don't introduce a third typeface or load fonts from a third-party service.",
+      "Don't add a second button style; one primary action per screen.",
+      "Don't round functional chrome beyond 8px; the softer radii belong to the message elements."
+    ]
+  }
+}
