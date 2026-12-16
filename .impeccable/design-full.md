@@ -205,7 +205,7 @@ Rounding grows with how "phone-like" an element is. Functional chrome stays near
 Solid and quiet. One variant only: Dispatch Blue fill, white text, grotesk 600 at 1rem, 14px by 24px padding, 8px radius. Hover brightens it slightly (brightness 1.12). Focus uses the global 3px Signal Amber outline. Used for the hero "Call" action and the 404 page's way home.
 
 ### Navigation
-Grotesk, 0.9375rem, Muted Slate links with no underline, 24px apart. Hover turns them to Ink; the current page gets Ink plus a 2px Dispatch Blue bottom border (`aria-current="page"`). The wordmark is grotesk 700 at 1.25rem in Ink. Header links: Home, Pricing, Call notifications, then the phone number as a Dispatch Blue 600 `tel:` link with tabular numerals. Under 760px the link reads "Call us" (same target, `aria-label` keeps the number) so the header stays two rows; under 360px the nav tightens to 12px gaps at 0.875rem to keep the four links on one row. Privacy Policy and SMS Terms live in the footer.
+Grotesk, 0.9375rem, Muted Slate links with no underline, 24px apart. Hover turns them to Ink; the current page gets Ink plus a 2px Dispatch Blue bottom border (`aria-current="page"`). The wordmark is grotesk 700 at 1.25rem in Ink. Header links: Home, Pricing, Call notifications, then the phone number as a Dispatch Blue 600 `tel:` link with tabular numerals. Under 760px the link reads "Call us" (same target, `aria-label` keeps the number) so the header stays two rows; under 760px the header is sticky (Paper background, 1px Rule Gray bottom border, no shadow) so "Call us" stays one tap away, and `scroll-padding-top: 120px` keeps anchor targets clear of it; under 360px the nav tightens to 12px gaps at 0.875rem to keep the four links on one row. Privacy Policy and SMS Terms live in the footer.
 
 ### Links (inline)
 Dispatch Blue, 1px underline offset 0.18em, thickening to 2px on hover.
@@ -226,7 +226,7 @@ The Google Form iframe: full width, 1px Rule Gray border, 12px radius, white bac
 A grotesk 0.9375rem Muted Slate line directly under the h1 on every legal page, 40px above the body.
 
 ### Quote Prompt and Terms Line (hero)
-Above the actions, a grotesk 600 1rem line asks for a quote and says what to include. Below them, a grotesk 1rem Ink line gives the staffed hours and invites a call outside them to hear the receptionist (the try-it route). Then a grotesk 0.9375rem Muted Slate line carries the binding pricing promise, quoted word for word from the pricing page, plus a "How pricing works" link (on its own 44px line on touch screens).
+Above the actions, a grotesk 600 1rem line asks for a quote and says what to include. Below them, 20px down, a grotesk 1rem Ink line opens with a 600-weight "Hear it yourself:" and explains the try-it route (call outside 8am to 5pm Eastern time; the AI takes details and a person calls back within 24 hours), the staffed hours and the email reply time. Then, 20px below, a grotesk 0.9375rem Muted Slate line carries the binding pricing promise, quoted word for word from the pricing page, plus a "How pricing works" link (on its own 44px line on touch screens).
 
 ### Fact List
 "Getting set up" and "What it won't do" on the home page (`.facts`): four h3 + paragraph pairs, each above a 1px Rule Gray line, two columns on desktop. Only facts confirmed in the receptionist's code, onboarding runbook and architecture plan: the limits come from the greeting compiler, the never-quote pricing default, the booking guard and the escalation hand-off.

@@ -238,9 +238,13 @@ li + li {
   text-wrap: pretty;
 }
 
+.hero-try strong {
+  font-weight: 600;
+}
+
 .hero-terms {
   max-width: 34em;
-  margin: 8px 0 0;
+  margin: 20px 0 0;
   font-family: var(--font-heading);
   font-size: 0.9375rem;
   line-height: 1.5;
@@ -564,13 +568,24 @@ li + li {
 }
 
 @media (max-width: 760px) {
+  /* Anchor jumps land below the sticky header. */
+  html {
+    scroll-padding-top: 120px;
+  }
+
   body {
     font-size: 1.0625rem;
   }
 
+  /* Keeps "Call us" one tap away however far down the page a phone reader scrolls. */
   .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1;
     padding-top: 20px;
     padding-bottom: 20px;
+    background: var(--paper);
+    border-bottom: 1px solid var(--rule);
   }
 
   .hero {
