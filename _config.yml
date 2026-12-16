@@ -1,0 +1,5 @@
+# GitHub Pages builds this site with Jekyll. Keep the agent-facing docs
+# in the repo but out of the published site.
+exclude:
+  - PRODUCT.md
+  - DESIGN.md
