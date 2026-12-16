@@ -168,9 +168,10 @@ li + li {
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 8px 24px;
+  width: calc(100% - 2 * var(--gutter));
+  max-width: calc(var(--page-width) - 2 * var(--gutter));
   margin-top: 96px;
-  padding-top: 24px;
-  padding-bottom: 40px;
+  padding: 24px 0 40px;
   border-top: 1px solid var(--rule);
   font-family: var(--font-heading);
   font-size: 0.875rem;
@@ -204,8 +205,27 @@ li + li {
 
 .hero-lede {
   max-width: 34em;
-  margin: 0 0 32px;
+  margin: 0 0 24px;
   font-size: 1.1875rem;
+  text-wrap: pretty;
+}
+
+.hero-quote {
+  max-width: 34em;
+  margin: 0 0 16px;
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.hero-terms {
+  max-width: 34em;
+  margin: 20px 0 0;
+  font-family: var(--font-heading);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: var(--muted);
 }
 
 .hero-actions {
@@ -214,12 +234,6 @@ li + li {
   align-items: center;
   gap: 12px 24px;
   font-family: var(--font-heading);
-}
-
-.hero-phone {
-  color: var(--ink);
-  font-weight: 600;
-  font-variant-numeric: tabular-nums;
 }
 
 .notification {
@@ -238,6 +252,16 @@ li + li {
   margin: 0 0 16px;
   font-size: 0.875rem;
   font-weight: 600;
+}
+
+.notification-tag {
+  margin-left: auto;
+  padding: 2px 8px;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--muted);
 }
 
 .notification-sender::before {
@@ -297,7 +321,7 @@ li + li {
   font-size: 2.5rem;
   font-weight: 700;
   line-height: 1;
-  color: var(--brand);
+  color: var(--muted);
 }
 
 .steps p {
@@ -305,15 +329,42 @@ li + li {
   color: var(--muted);
 }
 
-.home-details {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0 64px;
-  padding-top: 8px;
+.home-sms {
+  padding: 8px 0 56px;
 }
 
-.home-details p {
+.home-sms p {
   max-width: var(--measure);
+}
+
+.closing {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 32px 64px;
+  align-items: end;
+  padding: 56px 0 0;
+  border-top: 1px solid var(--rule);
+}
+
+.closing h2 {
+  margin-top: 0;
+  font-size: clamp(1.75rem, 3.5vw, 2.25rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.closing-pitch p {
+  max-width: 34em;
+  margin: 0 0 24px;
+}
+
+.contact-label {
+  display: block;
+  margin-bottom: 8px;
+  font-family: var(--font-heading);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--muted);
 }
 
 /* Document pages: opt-in, terms, privacy */
@@ -456,8 +507,12 @@ li + li {
     padding: 24px 0 56px;
   }
 
+  .site-nav {
+    gap: 4px 18px;
+  }
+
   .steps ol,
-  .home-details {
+  .closing {
     grid-template-columns: 1fr;
   }
 
@@ -470,6 +525,49 @@ li + li {
   }
 
   .site-footer {
+    flex-direction: column;
     margin-top: 64px;
+    padding-top: 8px;
+  }
+
+  .site-footer nav {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .site-footer > span {
+    order: 1;
+    padding-top: 8px;
+  }
+}
+
+/* Touch screens get 44px-tall hit areas on every standalone link; text links set inside
+   paragraphs keep their line height, as WCAG 2.5.8 allows for inline targets. */
+@media (pointer: coarse), (max-width: 760px) {
+  .site-header {
+    row-gap: 0;
+    padding-top: 12px;
+    padding-bottom: 12px;
+  }
+
+  .hero-terms a {
+    display: flex;
+    width: fit-content;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .wordmark,
+  .site-nav a,
+  .hero-actions a:not(.button),
+  .contact-block a,
+  .site-footer a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .site-nav a {
+    padding: 0;
   }
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T16:55:04+00:00",
+  "generatedAt": "2026-12-16T18:19:04+00:00",
   "title": "Design System: CEAC Holdings",
   "extensions": {
     "colorMeta": {
@@ -153,7 +153,7 @@
       },
       "numeral": {
         "displayName": "Step Numeral",
-        "purpose": "How it works step numbers, in Dispatch Blue."
+        "purpose": "How it works step numbers, in Muted Slate."
       },
       "lede": {
         "displayName": "Lede",
@@ -217,8 +217,8 @@
       "kind": "card",
       "refersTo": "notification-card",
       "description": "Signature home-page example of the call-summary text an owner receives.",
-      "html": "<figure class=\"ds-card\"><p class=\"ds-sender\">CEAC Holdings</p><p class=\"ds-bubble\">CEAC Holdings: After-hours call 8:15pm (2m14s)<br>Dave Turner, (555) 000-0142<br>New booking - burst pipe, wants someone tonight<br>Transfer to you: no answer</p><figcaption class=\"ds-caption\">Example call summary.</figcaption></figure>",
-      "css": ":host{--paper:#f6f7f5;--surface:#fff;--ink:#18212e;--muted:#5d6672;--rule:#d8dce1;--brand:#23507a;--brand-ink:#fff;--signal:#f0b000;--bubble:#e9eef3;--font-heading:'Schibsted Grotesk','Helvetica Neue',Arial,sans-serif;--font-body:'Source Serif 4',Georgia,'Times New Roman',serif} .ds-card{margin:0;padding:24px;background:var(--surface);border:1px solid var(--rule);border-radius:20px;font-family:var(--font-heading);color:var(--ink);max-width:420px}.ds-sender{display:flex;align-items:center;gap:10px;margin:0 0 16px;font-size:0.875rem;font-weight:600}.ds-sender::before{content:'';width:10px;height:10px;border-radius:50%;background:var(--signal)}.ds-bubble{margin:0;padding:16px 18px;background:var(--bubble);border-radius:18px 18px 18px 4px;font-size:0.9375rem;line-height:1.5}.ds-caption{margin-top:14px;font-size:0.8125rem;color:var(--muted)}"
+      "html": "<figure class=\"ds-card\"><p class=\"ds-sender\">CEAC Holdings <span class=\"ds-tag\">Example</span></p><p class=\"ds-bubble\">CEAC Holdings: After-hours call 8:15pm (2m14s)<br>Dave Turner, (555) 000-0142<br>New booking - burst pipe, wants someone tonight<br>Transfer to you: no answer</p><figcaption class=\"ds-caption\">Owners who opt in get a summary like this after each call we answer.</figcaption></figure>",
+      "css": ":host{--paper:#f6f7f5;--surface:#fff;--ink:#18212e;--muted:#5d6672;--rule:#d8dce1;--brand:#23507a;--brand-ink:#fff;--signal:#f0b000;--bubble:#e9eef3;--font-heading:'Schibsted Grotesk','Helvetica Neue',Arial,sans-serif;--font-body:'Source Serif 4',Georgia,'Times New Roman',serif} .ds-card{margin:0;padding:24px;background:var(--surface);border:1px solid var(--rule);border-radius:20px;font-family:var(--font-heading);color:var(--ink);max-width:420px}.ds-sender{display:flex;align-items:center;gap:10px;margin:0 0 16px;font-size:0.875rem;font-weight:600}.ds-sender::before{content:'';width:10px;height:10px;border-radius:50%;background:var(--signal)}.ds-bubble{margin:0;padding:16px 18px;background:var(--bubble);border-radius:18px 18px 18px 4px;font-size:0.9375rem;line-height:1.5}.ds-caption{margin-top:14px;font-size:0.8125rem;color:var(--muted)}.ds-tag{margin-left:auto;padding:2px 8px;border:1px solid var(--rule);border-radius:4px;font-size:0.8125rem;font-weight:600;color:var(--muted)}"
     },
     {
       "name": "Message Bubble",
@@ -258,7 +258,7 @@
     "rules": [
       {
         "name": "The One Action Color Rule",
-        "body": "Dispatch Blue is reserved for things you can click or tap, plus the step numerals. Don't use it for decoration, backgrounds or section fills.",
+        "body": "Dispatch Blue is reserved for things you can click or tap. Don't use it for decoration, backgrounds or section fills.",
         "section": "colors"
       },
       {
@@ -282,7 +282,7 @@
     ],
     "donts": [
       "Don't add drop shadows, gradients or background images.",
-      "Don't use Dispatch Blue (#23507a) for anything that isn't interactive or a step numeral.",
+      "Don't use Dispatch Blue (#23507a) for anything that isn't interactive.",
       "Don't use Signal Amber (#f0b000) outside focus and the new-message dot.",
       "Don't introduce a third typeface or load fonts from a third-party service.",
       "Don't add a second button style; one primary action per screen.",

@@ -120,12 +120,12 @@ Spacing: xs 8px, sm 12px, gutter 16px, md 24px, lg 32px, xl 48px, xxl 64px, sect
 Radius: focus 2px, checkbox 4px, button 8px, panel 12px, bubble 18px, card 20px
 North Star: "The Plain-Spoken Notice"
 Rules:
-- The One Action Color Rule. Dispatch Blue is reserved for things you can click or tap, plus the step numerals.
+- The One Action Color Rule. Dispatch Blue is reserved for things you can click or tap.
 - The Amber Means Now Rule. Signal Amber marks attention in the present moment (focus, a new message).
 - The No Shadows Rule. Never add a drop shadow.
 Don't:
 - Don't add drop shadows, gradients or background images.
-- Don't use Dispatch Blue (#23507a) for anything that isn't interactive or a step numeral.
+- Don't use Dispatch Blue (#23507a) for anything that isn't interactive.
 - Don't use Signal Amber (#f0b000) outside focus and the new-message dot.
 - Don't introduce a third typeface or load fonts from a third-party service.
 - Don't add a second button style; one primary action per screen.
@@ -137,5 +137,5 @@ Do:
 - Do show SMS content in the Message Bubble with the exact wording the service sends.
 - Do keep the 3px Signal Amber focus outline on every focusable element.
 - Do define every new color in both the light and the dark `:root` blocks.
-Components (13): Buttons, Navigation, Links (inline), Notification Card (signature), Message Bubble (signature), Consent Preview, Embedded Form Frame, Effective Date, Primary Button, Site Navigation, Inline Link, Notification Card, Message Bubble
+Components (11): Buttons, Navigation, Links (inline), Notification Card (signature), Message Bubble (signature), Consent Preview, Embedded Form Frame, Effective Date, Quote Prompt and Terms Line, Closing Call to Action, Touch Targets
 Full: .impeccable/design-full.md (read a section when you need its detail)

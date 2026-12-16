@@ -3,20 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CEAC Holdings</title>
+  <title>CEAC Holdings — AI phone receptionist for small service businesses</title>
   <meta name="description" content="CEAC Holdings provides an AI phone receptionist for small service businesses.">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="CEAC Holdings">
-  <meta property="og:title" content="CEAC Holdings">
+  <meta property="og:title" content="CEAC Holdings — AI phone receptionist for small service businesses">
   <meta property="og:description" content="CEAC Holdings provides an AI phone receptionist for small service businesses.">
   <meta property="og:url" content="https://ceacholdings.com/">
   <meta property="og:image" content="https://ceacholdings.com/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="CEAC Holdings: an AI receptionist that answers every call, with an example call summary text.">
+  <meta property="og:image:alt" content="CEAC Holdings: an AI receptionist that answers the calls you miss, with an example call summary text.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -27,31 +27,39 @@
     <a class="wordmark" href="/">CEAC Holdings</a>
     <nav class="site-nav" aria-label="Main">
       <a href="/" aria-current="page">Home</a>
-      <a href="/sms-opt-in.html">Call notifications</a>
-      <a href="/sms-terms.html">SMS Terms</a>
-      <a href="/privacy.html">Privacy</a>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/sms-opt-in.html">Text sign-up</a>
+      <a href="/privacy.html">Privacy Policy</a>
     </nav>
   </header>
 
   <main class="home">
     <section class="hero">
       <div>
-        <h1>An AI receptionist that answers every call</h1>
+        <h1>An AI receptionist that answers the calls you miss</h1>
         <p class="hero-lede">
-          CEAC Holdings provides an AI phone receptionist for small service businesses such as
-          plumbers, electricians and dental offices. When you cannot pick up, our receptionist
-          answers for you.
+          For plumbers, electricians, dental offices and other small service businesses. You decide
+          what it may book, and it transfers urgent calls to you.
+        </p>
+        <p class="hero-quote">
+          Call or email for a quote. Tell us your type of business and roughly how many calls you
+          get each week.
         </p>
         <div class="hero-actions">
           <a class="button" href="tel:+12026447965">Call (202) 644-7965</a>
-          <a href="mailto:support@ceacholdings.com">support@ceacholdings.com</a>
+          <a href="mailto:support@ceacholdings.com?subject=Quote%20request">support@ceacholdings.com</a>
         </div>
+        <p class="hero-terms">
+          A person answers this number. Monthly subscription, quoted for your business. You pay
+          nothing until you have accepted a quote in writing.
+          <a href="/pricing.html">How pricing works</a>
+        </p>
       </div>
 
       <figure class="notification">
-        <p class="notification-sender">CEAC Holdings</p>
+        <p class="notification-sender">CEAC Holdings <span class="notification-tag">Example</span></p>
         <p class="notification-message">CEAC Holdings: After-hours call 8:15pm (2m14s)<br>Dave Turner, (555) 000-0142<br>New booking - burst pipe, wants someone tonight<br>Transfer to you: no answer</p>
-        <figcaption>Example call summary. Owners who opt in get one after each call we answer.</figcaption>
+        <figcaption>Owners who opt in get a summary like this after each call we answer. &ldquo;Transfer to you: no answer&rdquo; means the receptionist tried to put the caller through to you and you didn&rsquo;t pick up.</figcaption>
       </figure>
     </section>
 
@@ -65,8 +73,10 @@
         <li>
           <h3>Our receptionist answers</h3>
           <p>
-            It takes the caller's details, books appointments where you allow it, and transfers
-            urgent calls to you.
+            It tells callers they're speaking with an automated AI assistant, takes their details,
+            books appointments where you allow it (on your Google
+            Calendar, if you connect it) and transfers urgent calls to you.
+            <a href="/privacy.html#google-calendar">How we use your calendar</a>
           </p>
         </li>
         <li>
@@ -76,26 +86,32 @@
       </ol>
     </section>
 
-    <div class="home-details">
-      <section>
-        <h2>Call notifications by text</h2>
+    <section class="home-sms" aria-labelledby="sms-heading">
+        <h2 id="sms-heading">Call notifications by text</h2>
         <p>
           Business owners who use our service can choose to receive a text message after each call
           our receptionist answers for them, summarizing who called and why. Owners sign up on our
           <a href="/sms-opt-in.html">call notifications page</a>. See our
           <a href="/sms-terms.html">SMS Terms</a> for details.
         </p>
-      </section>
+    </section>
 
-      <section>
-        <h2>Contact</h2>
-        <address class="contact-block">
-          CEAC Holdings LLC<br>
-          Phone: <a href="tel:+12026447965">(202) 644-7965</a><br>
-          Email: <a href="mailto:support@ceacholdings.com">support@ceacholdings.com</a>
-        </address>
-      </section>
-    </div>
+    <section class="closing" aria-labelledby="contact-heading">
+      <div class="closing-pitch">
+        <h2 id="contact-heading">Get a quote</h2>
+        <p>
+          Tell us your type of business and roughly how many calls you get each week. A person
+          answers this number.
+        </p>
+        <a class="button" href="tel:+12026447965">Call (202) 644-7965</a>
+      </div>
+      <address class="contact-block">
+        <span class="contact-label">Contact</span>
+        CEAC Holdings LLC<br>
+        Phone: <a href="tel:+12026447965">(202) 644-7965</a><br>
+        Email: <a href="mailto:support@ceacholdings.com?subject=Quote%20request">support@ceacholdings.com</a>
+      </address>
+    </section>
   </main>
 
   <footer class="site-footer">

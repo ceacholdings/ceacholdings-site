@@ -133,7 +133,7 @@ Color is almost absent. Off-white paper, near-black ink and a single deep blue d
 A quiet paper-and-ink palette with one working blue and one alert amber.
 
 ### Primary
-- **Dispatch Blue** (#23507a; #8cb8e0 in dark mode): links, the primary button, the active-page underline in the nav, and the step numerals on the home page. The only color that means "you can act on this."
+- **Dispatch Blue** (#23507a; #8cb8e0 in dark mode): links, the primary button and the active-page underline in the nav. The only color that means "you can act on this."
 
 ### Secondary
 - **Signal Amber** (#f0b000): the keyboard focus ring and the sender dot on the notification card. Nothing else.
@@ -142,12 +142,12 @@ A quiet paper-and-ink palette with one working blue and one alert amber.
 - **Receipt Paper** (#f6f7f5; dark #121820): page background.
 - **Surface White** (#ffffff; dark #1a222c): raised panels such as the notification card and consent preview.
 - **Ink** (#18212e; dark #e8ebee): body text and headings.
-- **Muted Slate** (#5d6672; dark #a2abb5): secondary text such as nav links, footer, effective dates, captions and step descriptions.
+- **Muted Slate** (#5d6672; dark #a2abb5): secondary text such as nav links, footer, effective dates, captions, step numbers and step descriptions.
 - **Rule Gray** (#d8dce1; dark #2f3944): borders and dividers.
 - **Bubble Gray** (#e9eef3; dark #26313d): text-message bubbles only.
 
 ### Named Rules
-**The One Action Color Rule.** Dispatch Blue is reserved for things you can click or tap, plus the step numerals. Don't use it for decoration, backgrounds or section fills.
+**The One Action Color Rule.** Dispatch Blue is reserved for things you can click or tap. Don't use it for decoration, backgrounds or section fills.
 
 **The Amber Means Now Rule.** Signal Amber marks attention in the present moment (focus, a new message). If it appears anywhere else, it's wrong.
 
@@ -162,7 +162,7 @@ Both fonts are self-hosted so visitors' browsers never contact a third-party fon
 - **Display** (700, clamp 2.25rem to 3.5rem, 1.15, -0.025em): page titles (h1) only, balanced wrapping.
 - **Headline** (600, 1.5rem, 1.15, -0.01em): section headings (h2), 48px above, 12px below.
 - **Title** (600, 1.125rem, 1.15): step and sub-section headings (h3).
-- **Numeral** (700, 2.5rem, line-height 1): the "How it works" step numbers, in Dispatch Blue.
+- **Numeral** (700, 2.5rem, line-height 1): the "How it works" step numbers, in Muted Slate.
 - **Lede** (400, 1.1875rem, 1.65): the hero paragraph, max 34em.
 - **Body** (400, 1.125rem, 1.65; 1.0625rem under 760px): all running text, capped at the 68ch measure.
 - **Label** (grotesk, 0.9375rem): nav links, effective dates, consent-preview titles, message bubbles, form fallback notes.
@@ -208,7 +208,7 @@ Grotesk, 0.9375rem, Muted Slate links with no underline, 24px apart. Hover turns
 Dispatch Blue, 1px underline offset 0.18em, thickening to 2px on hover.
 
 ### Notification Card (signature)
-The home-page example of a call summary: Surface White, 1px Rule Gray border, 20px radius, 24px padding (18px on mobile). A sender line with a 10px Signal Amber dot sits above a Bubble Gray message bubble, with a muted caption below stating it's an example.
+The home-page example of a call summary: Surface White, 1px Rule Gray border, 20px radius, 24px padding (18px on mobile). A sender line with a 10px Signal Amber dot and a right-aligned "Example" tag (Muted Slate, 1px Rule Gray border, 4px radius) sits above a Bubble Gray message bubble, with a muted caption below explaining the summary.
 
 ### Message Bubble (signature)
 Bubble Gray, grotesk 0.9375rem at 1.5 line height, 14px by 18px padding (16px by 18px inside the notification card), 18px radius with a 4px bottom-left tail, max 30em wide. Shows SMS wording exactly as sent.
@@ -222,6 +222,15 @@ The Google Form iframe: full width, 1px Rule Gray border, 12px radius, white bac
 ### Effective Date
 A grotesk 0.9375rem Muted Slate line directly under the h1 on every legal page, 40px above the body.
 
+### Quote Prompt and Terms Line (hero)
+Above the actions, a grotesk 600 1rem line asks for a quote and says what to include. Below them, a grotesk 0.9375rem Muted Slate line carries who answers and the binding pricing promise, quoted word for word from the pricing page, plus a "How pricing works" link (on its own 44px line on touch screens).
+
+### Closing Call to Action
+A "Get a quote" section closes the home page above a 1px Rule Gray rule: a larger headline (700, clamp 1.75rem to 2.25rem), one sentence, and the primary button, with the Contact block beside it (stacked on phones). It is the second and last primary button on the page.
+
+### Touch Targets
+On touch screens and below 760px, every standalone link (wordmark, nav, hero email, pricing link, contact links, footer links) gets a hit area at least 44px tall; links inside sentences keep their line height. The phone footer stacks its links one per row.
+
 ## Do's and Don'ts
 
 ### Do:
@@ -234,7 +243,7 @@ A grotesk 0.9375rem Muted Slate line directly under the h1 on every legal page, 
 
 ### Don't:
 - **Don't** add drop shadows, gradients or background images.
-- **Don't** use Dispatch Blue (#23507a) for anything that isn't interactive or a step numeral.
+- **Don't** use Dispatch Blue (#23507a) for anything that isn't interactive.
 - **Don't** use Signal Amber (#f0b000) outside focus and the new-message dot.
 - **Don't** introduce a third typeface or load fonts from a third-party service.
 - **Don't** add a second button style; one primary action per screen.
