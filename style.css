@@ -163,6 +163,12 @@ li + li {
   border-bottom-color: var(--brand);
 }
 
+.site-nav .nav-phone {
+  color: var(--brand);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
 .site-footer {
   display: flex;
   flex-wrap: wrap;
@@ -300,8 +306,8 @@ li + li {
 
 .steps ol {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 32px 48px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 40px 64px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -324,13 +330,59 @@ li + li {
   color: var(--muted);
 }
 
-.steps p {
+.steps p,
+.setup p {
   margin: 0;
   color: var(--muted);
 }
 
+.greeting {
+  margin: 16px 0 0;
+}
+
+.greeting figcaption {
+  margin-bottom: 8px;
+  font-family: var(--font-heading);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.steps .greeting .message-bubble {
+  color: var(--ink);
+}
+
+.setup {
+  padding: 56px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.setup h2 {
+  margin-top: 0;
+  margin-bottom: 24px;
+}
+
+.setup ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 64px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.setup li {
+  margin: 0;
+  padding: 20px 0;
+  border-top: 1px solid var(--rule);
+}
+
 .home-sms {
-  padding: 8px 0 56px;
+  padding: 64px 0 0;
+}
+
+.home-sms h2 {
+  margin-top: 0;
 }
 
 .home-sms p {
@@ -356,6 +408,15 @@ li + li {
 .closing-pitch p {
   max-width: 34em;
   margin: 0 0 24px;
+}
+
+.contact-hours {
+  display: block;
+  margin-top: 12px;
+  font-family: var(--font-heading);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: var(--muted);
 }
 
 .contact-label {
@@ -511,7 +572,13 @@ li + li {
     gap: 4px 18px;
   }
 
+  /* On phones the number wraps onto a third header row, pushing each page's content down. */
+  .site-nav .nav-phone {
+    display: none;
+  }
+
   .steps ol,
+  .setup ul,
   .closing {
     grid-template-columns: 1fr;
   }
