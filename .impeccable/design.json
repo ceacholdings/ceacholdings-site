@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T19:00:23+00:00",
+  "generatedAt": "2026-12-16T19:29:02+00:00",
   "title": "Design System: CEAC Holdings",
   "extensions": {
     "colorMeta": {
@@ -200,7 +200,7 @@
       "name": "Site Navigation",
       "kind": "nav",
       "refersTo": "nav-link",
-      "description": "Header wordmark, muted nav links and a Dispatch Blue phone link (hidden under 760px); current page underlined in Dispatch Blue.",
+      "description": "Header wordmark, muted nav links and a Dispatch Blue phone link (reads \"Call us\" under 760px); current page underlined in Dispatch Blue.",
       "html": "<header class=\"ds-header\"><a class=\"ds-wordmark\" href=\"#\">CEAC Holdings</a><nav class=\"ds-nav\"><a href=\"#\" aria-current=\"page\">Home</a><a href=\"#\">Pricing</a><a href=\"#\">Call notifications</a><a class=\"ds-nav-phone\" href=\"#\">(202) 644-7965</a></nav></header>",
       "css": ":host{--paper:#f6f7f5;--surface:#fff;--ink:#18212e;--muted:#5d6672;--rule:#d8dce1;--brand:#23507a;--brand-ink:#fff;--signal:#f0b000;--bubble:#e9eef3;--font-heading:'Schibsted Grotesk','Helvetica Neue',Arial,sans-serif;--font-body:'Source Serif 4',Georgia,'Times New Roman',serif} .ds-header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px;padding:28px 16px;font-family:var(--font-heading);background:var(--paper)}.ds-wordmark{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;color:var(--ink);text-decoration:none}.ds-nav{display:flex;flex-wrap:wrap;gap:4px 24px;font-size:0.9375rem}.ds-nav a{color:var(--muted);text-decoration:none;padding:4px 0;border-bottom:2px solid transparent}.ds-nav a:hover{color:var(--ink)}.ds-nav a[aria-current=page]{color:var(--ink);border-bottom-color:var(--brand)}.ds-nav a:focus-visible,.ds-wordmark:focus-visible{outline:3px solid var(--signal);outline-offset:2px;border-radius:2px;}.ds-nav a.ds-nav-phone{color:var(--brand);font-weight:600;font-variant-numeric:tabular-nums}"
     },

@@ -142,7 +142,7 @@ A quiet paper-and-ink palette with one working blue and one alert amber.
 - **Receipt Paper** (#f6f7f5; dark #121820): page background.
 - **Surface White** (#ffffff; dark #1a222c): raised panels such as the notification card and consent preview.
 - **Ink** (#18212e; dark #e8ebee): body text and headings.
-- **Muted Slate** (#5d6672; dark #a2abb5): secondary text such as nav links, footer, effective dates, captions, step numbers and step descriptions.
+- **Muted Slate** (#5d6672; dark #a2abb5): secondary text such as nav links, footer, effective dates, captions and step numbers. Step and fact-list descriptions are Ink, because they carry the argument.
 - **Rule Gray** (#d8dce1; dark #2f3944): borders and dividers.
 - **Bubble Gray** (#e9eef3; dark #26313d): text-message bubbles only.
 
@@ -175,8 +175,9 @@ Phone numbers in the hero use tabular figures.
 - Page width caps at 1040px with a 16px side gutter. Document pages (pricing, privacy, refunds, SMS terms, opt-in) narrow to the 68ch measure plus gutters.
 - Home hero: two columns (1.15fr text / 1fr notification card), 48px by 64px gaps, stacking to one column under 760px.
 - "How it works": four numbered steps in a two-by-two grid (40px by 64px gaps) between top and bottom rules, 56px vertical padding, stacking to one column on mobile.
-- "Getting set up": four items in two columns, each above a 1px Rule Gray line, 56px vertical padding and a bottom rule; one column on mobile.
-- Home order: hero, How it works, Getting set up, Get a quote, then the SMS program section (compliance wording, unchanged) above the footer.
+- "Getting set up" and "What it won't do": fact lists, four items each in two columns, each item above a 1px Rule Gray line, 56px vertical padding and a bottom rule; one column on mobile.
+- Home order: hero, How it works, Getting set up, What it won't do, the SMS program section (compliance wording, unchanged, 56px padding), then Get a quote, which closes the page.
+- Step, fact-list and closing paragraphs use `text-wrap: pretty` so no last line holds a single word.
 - Spacing steps in use: 8, 12, 16, 24, 32, 48, 56, 64, 80 and 96px. Sections separate with 48px above headings; the footer sits 96px below content (64px on mobile).
 - One breakpoint: 760px.
 
@@ -204,7 +205,7 @@ Rounding grows with how "phone-like" an element is. Functional chrome stays near
 Solid and quiet. One variant only: Dispatch Blue fill, white text, grotesk 600 at 1rem, 14px by 24px padding, 8px radius. Hover brightens it slightly (brightness 1.12). Focus uses the global 3px Signal Amber outline. Used for the hero "Call" action and the 404 page's way home.
 
 ### Navigation
-Grotesk, 0.9375rem, Muted Slate links with no underline, 24px apart. Hover turns them to Ink; the current page gets Ink plus a 2px Dispatch Blue bottom border (`aria-current="page"`). The wordmark is grotesk 700 at 1.25rem in Ink. Header links: Home, Pricing, Call notifications, then the phone number as a Dispatch Blue 600 `tel:` link with tabular numerals (hidden under 760px so the header stays two rows). Privacy Policy and SMS Terms live in the footer.
+Grotesk, 0.9375rem, Muted Slate links with no underline, 24px apart. Hover turns them to Ink; the current page gets Ink plus a 2px Dispatch Blue bottom border (`aria-current="page"`). The wordmark is grotesk 700 at 1.25rem in Ink. Header links: Home, Pricing, Call notifications, then the phone number as a Dispatch Blue 600 `tel:` link with tabular numerals. Under 760px the link reads "Call us" (same target, `aria-label` keeps the number) so the header stays two rows; under 360px the nav tightens to 12px gaps at 0.875rem to keep the four links on one row. Privacy Policy and SMS Terms live in the footer.
 
 ### Links (inline)
 Dispatch Blue, 1px underline offset 0.18em, thickening to 2px on hover.
@@ -225,10 +226,10 @@ The Google Form iframe: full width, 1px Rule Gray border, 12px radius, white bac
 A grotesk 0.9375rem Muted Slate line directly under the h1 on every legal page, 40px above the body.
 
 ### Quote Prompt and Terms Line (hero)
-Above the actions, a grotesk 600 1rem line asks for a quote and says what to include. Below them, a grotesk 0.9375rem Muted Slate line carries who answers and the binding pricing promise, quoted word for word from the pricing page, plus a "How pricing works" link (on its own 44px line on touch screens).
+Above the actions, a grotesk 600 1rem line asks for a quote and says what to include. Below them, a grotesk 1rem Ink line gives the staffed hours and invites a call outside them to hear the receptionist (the try-it route). Then a grotesk 0.9375rem Muted Slate line carries the binding pricing promise, quoted word for word from the pricing page, plus a "How pricing works" link (on its own 44px line on touch screens).
 
-### Setup List
-"Getting set up" on the home page: four h3 + muted paragraph pairs, each above a 1px Rule Gray line, two columns on desktop. Only facts confirmed in the receptionist's onboarding runbook and architecture plan.
+### Fact List
+"Getting set up" and "What it won't do" on the home page (`.facts`): four h3 + paragraph pairs, each above a 1px Rule Gray line, two columns on desktop. Only facts confirmed in the receptionist's code, onboarding runbook and architecture plan: the limits come from the greeting compiler, the never-quote pricing default, the booking guard and the escalation hand-off.
 
 ### Closing Call to Action
 A "Get a quote" section above a 1px Rule Gray rule: a larger headline (700, clamp 1.75rem to 2.25rem), what the written quote contains and the no-charge / no-contract terms from the pricing page, then the primary button and the email link (same pair as the hero). The Contact block sits beside it (stacked on phones): company, Washington, DC, phone, email, and a muted hours line. It is the second and last primary button on the page.

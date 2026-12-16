@@ -169,6 +169,10 @@ li + li {
   font-variant-numeric: tabular-nums;
 }
 
+.nav-phone-short {
+  display: none;
+}
+
 .site-footer {
   display: flex;
   flex-wrap: wrap;
@@ -225,9 +229,18 @@ li + li {
   line-height: 1.5;
 }
 
-.hero-terms {
+.hero-try {
   max-width: 34em;
   margin: 20px 0 0;
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+.hero-terms {
+  max-width: 34em;
+  margin: 8px 0 0;
   font-family: var(--font-heading);
   font-size: 0.9375rem;
   line-height: 1.5;
@@ -331,9 +344,9 @@ li + li {
 }
 
 .steps p,
-.setup p {
+.facts p {
   margin: 0;
-  color: var(--muted);
+  text-wrap: pretty;
 }
 
 .greeting {
@@ -348,21 +361,17 @@ li + li {
   color: var(--muted);
 }
 
-.steps .greeting .message-bubble {
-  color: var(--ink);
-}
-
-.setup {
+.facts {
   padding: 56px 0;
   border-bottom: 1px solid var(--rule);
 }
 
-.setup h2 {
+.facts h2 {
   margin-top: 0;
   margin-bottom: 24px;
 }
 
-.setup ul {
+.facts ul {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0 64px;
@@ -371,14 +380,14 @@ li + li {
   list-style: none;
 }
 
-.setup li {
+.facts li {
   margin: 0;
   padding: 20px 0;
   border-top: 1px solid var(--rule);
 }
 
 .home-sms {
-  padding: 64px 0 0;
+  padding: 56px 0;
 }
 
 .home-sms h2 {
@@ -408,6 +417,7 @@ li + li {
 .closing-pitch p {
   max-width: 34em;
   margin: 0 0 24px;
+  text-wrap: pretty;
 }
 
 .contact-hours {
@@ -572,13 +582,18 @@ li + li {
     gap: 4px 18px;
   }
 
-  /* On phones the number wraps onto a third header row, pushing each page's content down. */
-  .site-nav .nav-phone {
+  /* The full number wraps onto a third header row on phones; the short label keeps one tap to
+     call on every screen. */
+  .nav-phone-number {
     display: none;
   }
 
+  .nav-phone-short {
+    display: inline;
+  }
+
   .steps ol,
-  .setup ul,
+  .facts ul,
   .closing {
     grid-template-columns: 1fr;
   }
@@ -605,6 +620,14 @@ li + li {
   .site-footer > span {
     order: 1;
     padding-top: 8px;
+  }
+}
+
+/* Keeps the four header links on one row on the narrowest phones. */
+@media (max-width: 360px) {
+  .site-nav {
+    gap: 4px 12px;
+    font-size: 0.875rem;
   }
 }
 

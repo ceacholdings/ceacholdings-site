@@ -137,5 +137,5 @@ Do:
 - Do show SMS content in the Message Bubble with the exact wording the service sends.
 - Do keep the 3px Signal Amber focus outline on every focusable element.
 - Do define every new color in both the light and the dark `:root` blocks.
-Components (12): Buttons, Navigation, Links (inline), Notification Card (signature), Message Bubble (signature), Consent Preview, Embedded Form Frame, Effective Date, Quote Prompt and Terms Line, Setup List, Closing Call to Action, Touch Targets
+Components (12): Buttons, Navigation, Links (inline), Notification Card (signature), Message Bubble (signature), Consent Preview, Embedded Form Frame, Effective Date, Quote Prompt and Terms Line, Fact List, Closing Call to Action, Touch Targets
 Full: .impeccable/design-full.md (read a section when you need its detail)
